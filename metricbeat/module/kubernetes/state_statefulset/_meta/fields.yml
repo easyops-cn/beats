@@ -25,6 +25,10 @@
           type: long
           description: >
             The number of ready replicas per StatefulSet
+        - name: updated
+          type: long
+          description: >
+            The number of updated replicas per StatefulSet
     - name: generation
       type: group
       description: >
