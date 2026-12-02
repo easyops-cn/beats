@@ -47,6 +47,7 @@ var (
 			"kube_daemonset_status_desired_number_scheduled": p.Metric("replicas.desired"),
 			"kube_daemonset_status_number_ready":             p.Metric("replicas.ready"),
 			"kube_daemonset_status_number_unavailable":       p.Metric("replicas.unavailable"),
+			"kube_daemonset_status_updated_number_scheduled": p.Metric("replicas.updated"),
 		},
 
 		Labels: map[string]p.LabelMap{

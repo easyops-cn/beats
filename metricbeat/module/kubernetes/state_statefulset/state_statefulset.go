@@ -48,6 +48,7 @@ var (
 			"kube_statefulset_replicas":                   p.Metric("replicas.desired"),
 			"kube_statefulset_status_replicas":            p.Metric("replicas.observed"),
 			"kube_statefulset_status_replicas_ready":      p.Metric("replicas.ready"),
+			"kube_statefulset_status_replicas_updated":    p.Metric("replicas.updated"),
 		},
 
 		Labels: map[string]p.LabelMap{

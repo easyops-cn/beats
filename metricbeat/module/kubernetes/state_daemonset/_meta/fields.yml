@@ -27,3 +27,7 @@
           type: long
           description: >
             The number of unavailable replicas per DaemonSet
+        - name: updated
+          type: long
+          description: >
+            The number of updated replicas per DaemonSet
