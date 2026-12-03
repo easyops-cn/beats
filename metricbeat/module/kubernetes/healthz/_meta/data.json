@@ -1,0 +1,10 @@
+{
+  "kubernetes": {
+    "healthz": {
+      "status": 1
+    },
+    "node": {
+      "name": "node-a"
+    }
+  }
+}

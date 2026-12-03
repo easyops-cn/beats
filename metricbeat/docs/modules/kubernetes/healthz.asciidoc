@@ -1,0 +1,11 @@
+:edit_url: https://github.com/elastic/beats/edit/main/metricbeat/module/kubernetes/healthz/_meta/docs.asciidoc
+
+[[metricbeat-metricset-kubernetes-healthz]]
+== Healthz metricset
+
+include::../../../module/kubernetes/healthz/_meta/docs.asciidoc[]
+
+[float]
+=== Fields
+
+include::../../../module/kubernetes/healthz/_meta/fields.yml[]

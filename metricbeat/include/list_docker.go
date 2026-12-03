@@ -39,6 +39,7 @@ import (
 	_ "github.com/elastic/beats/v7/metricbeat/module/kubernetes/controllermanager"
 	_ "github.com/elastic/beats/v7/metricbeat/module/kubernetes/event"
 	_ "github.com/elastic/beats/v7/metricbeat/module/kubernetes/node"
+	_ "github.com/elastic/beats/v7/metricbeat/module/kubernetes/healthz"
 	_ "github.com/elastic/beats/v7/metricbeat/module/kubernetes/pod"
 	_ "github.com/elastic/beats/v7/metricbeat/module/kubernetes/proxy"
 	_ "github.com/elastic/beats/v7/metricbeat/module/kubernetes/scheduler"

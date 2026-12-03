@@ -376,6 +376,8 @@ The following metricsets are available:
 
 * <<metricbeat-metricset-kubernetes-event,event>>
 
+* <<metricbeat-metricset-kubernetes-healthz,healthz>>
+
 * <<metricbeat-metricset-kubernetes-node,node>>
 
 * <<metricbeat-metricset-kubernetes-pod,pod>>
@@ -421,6 +423,8 @@ include::kubernetes/container.asciidoc[]
 include::kubernetes/controllermanager.asciidoc[]
 
 include::kubernetes/event.asciidoc[]
+
+include::kubernetes/healthz.asciidoc[]
 
 include::kubernetes/node.asciidoc[]
 

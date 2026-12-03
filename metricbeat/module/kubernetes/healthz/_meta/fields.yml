@@ -1,0 +1,10 @@
+- name: healthz
+  type: group
+  description: >
+    Kubelet health status.
+  release: ga
+  fields:
+    - name: status
+      type: long
+      description: >
+        Kubelet health status. 1 means healthy and 0 means unhealthy.
